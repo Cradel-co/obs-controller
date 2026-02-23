@@ -1,0 +1,13 @@
+{
+  "name": "Church OBS Controller",
+  "short_name": "OBS Control",
+  "description": "Panel de control de presentaciones para iglesia con OBS",
+  "start_url": "/control",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f0f1a",
+  "theme_color": "#6366f1",
+  "categories": ["productivity", "utilities"],
+  "icons": []
+}
